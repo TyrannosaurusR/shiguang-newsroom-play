@@ -6,11 +6,12 @@
 | assets/bgm_tension.mp3（急促曲：第二關、第三關） | OpenGameArt「Suspicious Loop」 https://opengameart.org/content/suspicious-loop （原檔 sus_corner_loop.mp3，存在 `tools/music_src/`；沒有用 RPG原型 裡加過「老唱片」濾波的 case_paper.mp3） | Hazmat Harry | CC0 |
 | 明體（內嵌在 index.html） | Noto Serif TC 可變字型 https://github.com/google/fonts/tree/main/ofl/notoseriftc （原檔與授權全文在 `tools/fonts/`），以 `tools/build.py` 固定成 400、700 兩個字重，只留頁面用到的字 | Google（Noto 專案；與 Adobe 思源宋體同源） | SIL OFL 1.1 |
 | assets/scene_station_office.jpg（第二關場景圖） | Google Gemini 依 v2 原型的 SVG 構圖重繪（`../gemini生圖測試/結果/有給SVG參照的 Gemini.jpg`），以 `tools/make_assets.py` 縮成寬 1200 | AI 生成 | 依 Gemini 使用條款；沒有查證商用條款 |
-| assets/cases/case1.webp～case6.webp（章節插圖 6 張，主畫面輪播） | 2026-12-01 由團隊用 Google Gemini 生成，提示詞見 `tools/case_art_prompts.md`；原圖和說明在 `tools/case_art/` | AI 生成 | 依 Gemini 使用條款；沒有查證商用條款 |
+| assets/cases/<案件 id>.webp（章節插圖 6 張，主畫面輪播；2026-12-01 起改用案件命名，例如 bannan.webp，內容沒動；第 2 關 xindian.webp 還沒生成，先用暫代圖） | 2026-12-01 由團隊用 Google Gemini 生成，提示詞見 `tools/case_art_prompts.md`；原圖和說明在 `tools/case_art/` | AI 生成 | 依 Gemini 使用條款；沒有查證商用條款 |
 | assets/avatar_xiaoan.jpg（小安頭像） | 跟 v2 原型版本 C 一樣，從隊友的 mockup（`../image.png`）裁出，以 `tools/make_assets.py` 產生 | 隊友的 mockup（AI 生成） | 團隊內部素材 |
 | assets/mascot/*.webp（時寶貼紙，12 個姿勢 × 3 套皮膚） | 團隊提供的貼紙圖（原檔存在 `tools/mascot_sheet.png`），以 `tools/make_mascot.py` 切成 12 張、白底改透明、補白色外框；黃色偵探裝、粉色兩套皮膚是程式只替西裝重新上色 | 團隊提供（原作者與授權請使用者補上） | 團隊內部素材 |
 | 聖誕帽、6 種萌寵頭像 | 本專案用 SVG 自繪（在 index.html 裡） | 本專案 | — |
-| 題目內容 | 改寫自 Taipei Times 1999.11.10、1999.12.20、1999.12.25 三篇報導（連結在遊戲結算頁） | Taipei Times | 示範用，正式版改用時報資訊中文原報導 |
+| 題目內容 | 改寫自 Taipei Times 1999.11.10、1999.12.20、1999.12.25 三篇報導（連結在遊戲結算頁）。第 2 關「新店線南段提前三週通車」只用 `../出題試跑/facts.json` 裡 usable 的事實（主要是 1999.11.10 那篇），每句都標事實編號，`tools/check_facts.js` 逐句比對數字和日期 | Taipei Times | 示範用，正式版改用時報資訊中文原報導 |
+| 新手引導（第 1 關新手訓練的遮罩聚光、說明泡泡） | 新手引導的做法參考隊友的 World Café 版（`add-version-d` 分支的 `.coach`／`.coach-ring`／`.coach-tip`），改寫成每個新動作第一次出現時才引導 | 隊友 | 團隊內部 |
 | 插圖（捷運、報紙、日曆、筆） | 本專案用 SVG／CSS 自繪（沿用正式版，改成夜色與紙本色票） | 本專案 | — |
 
 倒數計時的等寬字、小安值班簿的楷書都用玩家電腦上的系統字型，沒有內嵌。
